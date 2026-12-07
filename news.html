@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>News & Transfers | All-FutboL</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script src="js/config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/news.js" defer></script>
+  </head>
+  <body class="news">
+    <div class="backdrop"></div>
+    <header>
+      <a class="brand" href="index.html"><b>AF</b> All-FutboL</a
+      ><button class="menu" aria-label="Toggle navigation" data-i18n-aria-label="Toggle navigation">☰</button>
+      <nav>
+        <a href="matches.html" data-i18n="Matches">Matches</a
+        ><a class="active" href="news.html" data-i18n="News & Transfers">News & Transfers</a
+        ><a href="explore.html" data-i18n="Explore">Explore</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria-label="Choose language"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="ne" aria-pressed="false">NP</button></div>
+    </header>
+    <main class="wrap">
+      <section class="hero compact">
+        <small class="eyebrow" data-i18n="THE LATEST FROM THE TOUCHLINE">THE LATEST FROM THE TOUCHLINE</small>
+        <h1><span data-i18n="News &">News &</span> <em data-i18n="transfers">transfers</em></h1>
+        <p data-i18n="Headlines retain their original publisher, link and publication time.">Headlines retain their original publisher, link and publication time.</p>
+      </section>
+      <section class="glass panel">
+        <div class="heading">
+          <h2 data-i18n="Football news">Football news</h2>
+          <button class="primary" id="refresh-news" data-i18n="↻ Refresh news">↻ Refresh news</button>
+        </div>
+        <div id="status" class="status"></div>
+        <div class="toolbar">
+          <div class="filters">
+            <button class="filter active" data-filter="all" data-i18n="All">All</button
+            ><button class="filter" data-filter="transfer" data-i18n="Transfers">Transfers</button
+            ><button class="filter" data-filter="match" data-i18n="Match news">Match news</button>
+          </div>
+          <input id="search" type="search" placeholder="Search headlines…" data-i18n-placeholder="Search headlines…" />
+        </div>
+        <div id="news-list" class="cards">
+          <p class="empty" data-i18n="Loading publisher feeds…">Loading publisher feeds…</p>
+        </div>
+      </section>
+      <section class="glass panel">
+        <h2 data-i18n="Transfer watch">Transfer watch</h2>
+        <p class="muted" data-i18n="A filtered view of sourced RSS headlines. No rumours or deals are fabricated.">A filtered view of sourced RSS headlines. No rumours or deals are
+          fabricated.</p>
+        <div id="transfers"></div>
+      </section>
+      <footer data-i18n="News remains linked to its original publisher.">News remains linked to its original publisher.</footer>
+    </main>
+  </body>
+</html>

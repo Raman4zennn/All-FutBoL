@@ -1,0 +1,16 @@
+{
+  "label": "ARCHIVED REAL-MATCH SNAPSHOT \u2014 NOT LIVE DATA",
+  "purpose": "A single historical match example to demonstrate a verifiable snapshot format. It is not used as current fixtures.",
+  "date": "2022-12-18",
+  "competition": "FIFA World Cup 2022 Final",
+  "home_team": "Argentina",
+  "away_team": "France",
+  "full_time_score": "3-3",
+  "penalty_shootout": "Argentina won 4-2 on penalties",
+  "status": "HISTORICAL_FINAL",
+  "source": {
+    "publisher": "FIFA",
+    "url": "https://www.fifa.com/tournaments/mens/worldcup/2022qatar/match-center",
+    "note": "FIFA World Cup Qatar 2022 official match centre; verify the match record at the publisher."
+  }
+}

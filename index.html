@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>All-FutboL | Football, clearly</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script src="js/config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/matches.js" defer></script>
+  </head>
+  <body class="home">
+    <div class="backdrop"></div>
+    <header>
+      <a class="brand" href="index.html"><b>AF</b> All-FutboL</a
+      ><button class="menu" aria-label="Toggle navigation" data-i18n-aria-label="Toggle navigation">☰</button>
+      <nav>
+        <a class="active" href="index.html" data-i18n="Matches">Matches</a
+        ><a href="news.html" data-i18n="News & Transfers">News & Transfers</a
+        ><a href="explore.html" data-i18n="Explore">Explore</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria-label="Choose language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="ne" aria-pressed="false">NP</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow" data-i18n="THE BEAUTIFUL GAME, IN ONE PLACE">THE BEAUTIFUL GAME, IN ONE PLACE</p>
+        <h1><span data-i18n="Football,">Football,</span> <em data-i18n="clearly.">clearly.</em></h1>
+        <p>
+          <span data-i18n="Real fixtures, match information and football stories — with the source always visible.">Real fixtures, match information and football stories — with the
+          source always visible.</span>
+        </p>
+      </section>
+      <section class="glass nepal-league" aria-labelledby="nepal-league-title">
+        <div class="league-copy">
+          <p class="eyebrow" data-i18n="NEPAL · DOMESTIC FOOTBALL">NEPAL · DOMESTIC FOOTBALL</p>
+          <h2 id="nepal-league-title" data-i18n="Nepal Football League">Nepal Football League</h2>
+          <p data-i18n="A new club-owned top-flight league is planned to kick off in Kathmandu on 13 February 2027.">A new club-owned top-flight league is planned to kick off in Kathmandu on 13 February 2027.</p>
+          <div class="league-facts">
+            <div><strong data-i18n="10">10</strong><span data-i18n="Clubs">Clubs</span></div>
+            <div><strong data-i18n="4">4</strong><span data-i18n="Host cities">Host cities</span></div>
+            <div><strong data-i18n="13 February 2027">13 February 2027</strong><span data-i18n="Planned kick-off">Planned kick-off</span></div>
+          </div>
+          <p class="league-cities" data-i18n="Kathmandu · Dhangadhi · Pokhara · Biratnagar">Kathmandu · Dhangadhi · Pokhara · Biratnagar</p>
+          <p class="league-note" data-i18n="The league is announced, but its fixtures and results are not available here yet. FIFA suspended ANFA; that suspension is not the same as a ban on this league.">The league is announced, but its fixtures and results are not available here yet. FIFA suspended ANFA; that suspension is not the same as a ban on this league.</p>
+          <div class="league-links">
+            <a href="https://nfl.com.np/league/" target="_blank" rel="noopener" data-i18n="Official league site ↗">Official league site ↗</a>
+            <a href="https://english.onlinekhabar.com/nepal-football-league-home-away.html" target="_blank" rel="noopener" data-i18n="League report ↗">League report ↗</a>
+            <a href="https://english.onlinekhabar.com/fifa-suspends-anfa.html" target="_blank" rel="noopener" data-i18n="ANFA suspension report ↗">ANFA suspension report ↗</a>
+          </div>
+        </div>
+        <img class="league-image" src="https://nfl.com.np/img/photos/stadium-kathmandu.jpg" alt="Dasharath Stadium in Kathmandu" />
+      </section>
+      <div class="layout">
+        <section>
+          <div class="heading">
+            <div>
+              <small class="eyebrow" data-i18n="MATCH CENTRE">MATCH CENTRE</small>
+              <h2 data-i18n="Matches & fixtures">Matches & fixtures</h2>
+            </div>
+            <button class="primary" id="refresh" data-i18n="↻ Refresh data">↻ Refresh data</button>
+          </div>
+          <div id="status" class="status" role="status"></div>
+          <div class="toolbar">
+            <label for="date" data-i18n="Date">Date</label><input id="date" type="date" /><label
+              for="competition"
+              data-i18n="Competition">Competition</label
+            ><select id="competition">
+              <option value="all" data-i18n="All competitions">All competitions</option>
+              <option>PL</option>
+              <option>PD</option>
+              <option>BL1</option>
+              <option>SA</option>
+              <option>FL1</option>
+              <option>CL</option>
+            </select>
+          </div>
+          <div id="matches" class="stack">
+            <p class="glass empty" data-i18n="Loading real football data…">Loading real football data…</p>
+          </div>
+        </section>
+        <aside class="stack">
+          <section class="glass side">
+            <small class="eyebrow" data-i18n="YOUR SHORTLIST">YOUR SHORTLIST</small>
+            <h3 data-i18n="Favourite teams">Favourite teams</h3>
+            <div id="favourites" data-i18n="No favourites saved yet.">No favourites saved yet.</div>
+            <a class="more" href="explore.html" data-i18n="Explore clubs →">Explore clubs →</a>
+          </section>
+          <section class="glass side">
+            <small class="eyebrow" data-i18n="NO BLUFF DATA">NO BLUFF DATA</small>
+            <h3 data-i18n="Facts, not guesses.">Facts, not guesses.</h3>
+            <p>
+              <span data-i18n="When the provider does not supply a score or statistic, All-FutboL says so instead of inventing it.">When the provider does not supply a score or statistic, All-FutboL
+              says so instead of inventing it.</span>
+            </p>
+            <a class="more" href="README.md" data-i18n="Read the project guide →">Read the project guide →</a>
+          </section>
+        </aside>
+      </div>
+      <footer>
+        <span data-i18n="All-FutboL · Student project · Data availability depends on provider access">All-FutboL · Student project · Data availability depends on provider access</span>
+      </footer>
+    </main>
+  </body>
+</html>

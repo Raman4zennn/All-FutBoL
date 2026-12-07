@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Profile | All-FutboL</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script src="js/config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/profile.js" defer></script>
+  </head>
+  <body class="explore">
+    <div class="backdrop"></div>
+    <header>
+      <a class="brand" href="index.html"><b>AF</b> All-FutboL</a
+      ><button class="menu" aria-label="Toggle navigation" data-i18n-aria-label="Toggle navigation">☰</button>
+      <nav>
+        <a href="matches.html" data-i18n="Matches">Matches</a
+        ><a href="news.html" data-i18n="News & Transfers">News & Transfers</a
+        ><a class="active" href="explore.html" data-i18n="Explore">Explore</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria-label="Choose language"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="ne" aria-pressed="false">NP</button></div>
+    </header>
+    <main class="wrap">
+      <p class="crumb"><a href="explore.html" data-i18n="← Explore">← Explore</a></p>
+      <div id="status" class="status"></div>
+      <div id="profile"><p class="glass empty" data-i18n="Loading profile…">Loading profile…</p></div>
+      <footer data-i18n="Missing facts are labelled, never guessed.">Missing facts are labelled, never guessed.</footer>
+    </main>
+  </body>
+</html>
