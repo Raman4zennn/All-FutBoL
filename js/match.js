@@ -168,7 +168,7 @@ function renderFootballDataTab(name, match, box) {
       ['Full-time', score.fullTime ? `${score.fullTime.home ?? '—'} : ${score.fullTime.away ?? '—'}` : null],
       ['Winner', score.winner],
     ].filter(([, value]) => value != null);
-    box.innerHTML = `<h2>Match facts</h2>${rows.length ? rows.map(([label, value]) => `<div class="fact"><span class="muted">${UI.esc(label)}</span><b>${UI.esc(value)}</b></div>`).join('') : '<p class="muted-note">The provider has not supplied match facts for this record.</p>'}<p class="muted-note">Detailed goals, cards and substitutions require an endpoint that supplies event data.</p>`;
+    box.innerHTML = `<h2>Match facts</h2>${rows.length ? rows.map(([label, value]) => `<div class="fact"><span class="muted">${UI.esc(label)}</span><b>${UI.esc(value)}</b></div>`).join('') : '<p class="muted-note">Match facts are not available for this record.</p>'}<p class="muted-note">Detailed goals, cards and substitutions are not available here.</p>`;
   } else if (name === 'lineups') {
     box.innerHTML = '<h2>Lineups</h2><p class="muted-note">Starting XI, substitutes and formations are not included in the basic match response used here.</p>';
   } else if (name === 'stats') {

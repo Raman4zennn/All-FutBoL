@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nepal Football League | All-FutboL</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script src="js/config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/nepal.js" defer></script>
+  </head>
+  <body class="explore">
+    <div class="backdrop"></div>
+    <header>
+      <a class="brand" href="index.html"><b>AF</b> All-FutboL</a>
+      <button class="menu" aria-label="Toggle navigation">☰</button>
+      <nav>
+        <a href="matches.html">Matches</a>
+        <a href="news.html">News &amp; Transfers</a>
+        <a class="active" href="explore.html">Explore</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="ne" aria-pressed="false">NP</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero compact">
+        <small class="eyebrow">NEPAL · DOMESTIC FOOTBALL</small>
+        <h1>Nepal <em>Football League</em></h1>
+        <p>Season one begins 13 February 2027. Explore the announced clubs, league format and official information.</p>
+      </section>
+      <section class="league-overview glass">
+        <div class="league-facts">
+          <div><strong>10</strong><span>Clubs</span></div>
+          <div><strong>94</strong><span>Official proposed matches</span></div>
+          <div><strong>4</strong><span>Host cities</span></div>
+          <div><strong>13 Feb 2027</strong><span>Kick-off</span></div>
+        </div>
+        <div class="league-links">
+          <a href="https://nfl.com.np/league/" target="_blank" rel="noopener">Official league site ↗</a>
+          <a href="https://nfl.com.np/clubs/" target="_blank" rel="noopener">Official club directory ↗</a>
+        </div>
+      </section>
+      <section class="tabs glass panel" aria-label="League sections">
+        <button class="tab active" data-tab="fixtures">Fixtures</button>
+        <button class="tab" data-tab="clubs">Clubs</button>
+        <button class="tab" data-tab="players">Players</button>
+        <button class="tab" data-tab="stats">Stats &amp; achievements</button>
+      </section>
+      <section id="league-content" class="league-content" aria-live="polite"></section>
+    </main>
+  </body>
+</html>

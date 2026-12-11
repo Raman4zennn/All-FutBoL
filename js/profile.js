@@ -39,7 +39,7 @@ async function load() {
       render(data);
     } else {
       UI.status(status, I18n.t(explainError(error)), 'error');
-      target.innerHTML = `<p class="glass empty">${I18n.t('Profile unavailable from this provider.')}</p>`;
+      target.innerHTML = `<p class="glass empty">${I18n.t('Profile information is unavailable.')}</p>`;
     }
   }
 
@@ -62,6 +62,6 @@ async function load() {
       ];
     const squad = profile.squad || [];
 
-    target.innerHTML = `<section class="glass profile"><small class="eyebrow">${isTeam ? 'CLUB' : 'COMPETITION'} PROFILE</small>${profile.crest ? UI.crest(profile.crest, profile.name) : ''}<h1>${UI.esc(profile.name || 'Profile')}</h1><p class="muted">${UI.esc(profile.area?.name || profile.country || '')}</p></section><div class="profile-grid"><section class="glass profile"><h2>Basic information</h2>${facts.filter(([, value]) => value).map(([label, value]) => `<div class="fact"><span class="muted">${UI.esc(label)}</span><b>${UI.esc(value)}</b></div>`).join('') || '<p class="muted">Provider has not supplied these fields.</p>'}</section><section class="glass profile"><h2>${isTeam ? 'Squad' : 'Competition information'}</h2>${squad.length ? squad.slice(0, 30).map(player => `<div class="player"><span>${UI.esc(player.name)}</span><span>${UI.esc(player.position || '')}</span></div>`).join('') : '<p class="muted">Squad or player details are not available in this data response.</p>'}</section><section class="glass profile"><h2>Career, contracts & season stats</h2><p class="muted">Advanced player histories and season statistics depend on the data provider and competition.</p></section><section class="glass profile"><h2>Recent related news</h2><p class="muted">Search for “${UI.esc(profile.name)}” in the RSS news hub. Publisher and publication time are preserved.</p><a class="more" href="news.html">Open news hub →</a></section></div>`;
+    target.innerHTML = `<section class="glass profile"><small class="eyebrow">${isTeam ? 'CLUB' : 'COMPETITION'} PROFILE</small>${profile.crest ? UI.crest(profile.crest, profile.name) : ''}<h1>${UI.esc(profile.name || 'Profile')}</h1><p class="muted">${UI.esc(profile.area?.name || profile.country || '')}</p></section><div class="profile-grid"><section class="glass profile"><h2>Basic information</h2>${facts.filter(([, value]) => value).map(([label, value]) => `<div class="fact"><span class="muted">${UI.esc(label)}</span><b>${UI.esc(value)}</b></div>`).join('') || '<p class="muted">This information is not available.</p>'}</section><section class="glass profile"><h2>${isTeam ? 'Squad' : 'Competition information'}</h2>${squad.length ? squad.slice(0, 30).map(player => `<div class="player"><span>${UI.esc(player.name)}</span><span>${UI.esc(player.position || '')}</span></div>`).join('') : '<p class="muted">Squad or player details are not available.</p>'}</section><section class="glass profile"><h2>Career, contracts & season stats</h2><p class="muted">Advanced player histories and season statistics are not available here.</p></section><section class="glass profile"><h2>Recent related news</h2><p class="muted">Search for “${UI.esc(profile.name)}” in the RSS news hub. Publisher and publication time are preserved.</p><a class="more" href="news.html">Open news hub →</a></section></div>`;
   }
 }
